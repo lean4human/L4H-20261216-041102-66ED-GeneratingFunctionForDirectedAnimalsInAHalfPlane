@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At index zero the animal consists of the origin. At height one the allowed horizontal positions in the left half plane are zero and one.",
+      "clause": "shift",
+      "conclusion": "The constant one and the factor x place coefficient a of index n at index n plus one in the comparison series.",
+      "definitions": "A finite animal contains the origin and every other site has a predecessor at the preceding height. This gives in-set reachability by induction on height.",
+      "dependencies": "The candidate uses finite sets and natural arithmetic. The series form uses Mathlib’s integral formal power series for coefficient identities.",
+      "hypotheses": "Each upward step permits horizontal increments zero, one, two or three. The counted shapes lie in the specified closed half plane.",
+      "nonvacuity": "The origin and a vertical chain satisfy the predecessor and half-plane rules at every positive animal size.",
+      "quantifiers": "The formal series identity is an equality at every coefficient index. The input n is a natural number and the set size is one greater.",
+      "scope_and_credit": "The exact frozen OEIS revision records the lattice clarification by Jeff Sponaugle in Alain Denise’s entry. The comparison series is independently pinned where it is used.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the animal consists of the origin. At height one the allowed horizontal positions in the left half plane are zero and one.",
+      "clause": "quartic",
+      "conclusion": "The quartic coefficients and powers agree term for term with the displayed formal power series identity.",
+      "definitions": "A finite animal contains the origin and every other site has a predecessor at the preceding height. This gives in-set reachability by induction on height.",
+      "dependencies": "The candidate uses finite sets and natural arithmetic. The series form uses Mathlib’s integral formal power series for coefficient identities.",
+      "hypotheses": "Each upward step permits horizontal increments zero, one, two or three. The counted shapes lie in the specified closed half plane.",
+      "nonvacuity": "The origin and a vertical chain satisfy the predecessor and half-plane rules at every positive animal size.",
+      "quantifiers": "The formal series identity is an equality at every coefficient index. The input n is a natural number and the set size is one greater.",
+      "scope_and_credit": "The exact frozen OEIS revision records the lattice clarification by Jeff Sponaugle in Alain Denise’s entry. The comparison series is independently pinned where it is used.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the animal consists of the origin. At height one the allowed horizontal positions in the left half plane are zero and one.",
+      "clause": "quintic",
+      "conclusion": "The normalized series is constrained by exactly the reported quintic after substituting one plus x times the original series.",
+      "definitions": "A finite animal contains the origin and every other site has a predecessor at the preceding height. This gives in-set reachability by induction on height.",
+      "dependencies": "The candidate uses finite sets and natural arithmetic. The series form uses Mathlib’s integral formal power series for coefficient identities.",
+      "hypotheses": "Each upward step permits horizontal increments zero, one, two or three. The counted shapes lie in the specified closed half plane.",
+      "nonvacuity": "The origin and a vertical chain satisfy the predecessor and half-plane rules at every positive animal size.",
+      "quantifiers": "The formal series identity is an equality at every coefficient index. The input n is a natural number and the set size is one greater.",
+      "scope_and_credit": "The exact frozen OEIS revision records the lattice clarification by Jeff Sponaugle in Alain Denise’s entry. The comparison series is independently pinned where it is used.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d0b311268f0f39a2059ac19a54a6c7ad28378703b3d785aa26b9e0068e8dca2d",
+  "repository": "lean4human/L4H-20261216-041102-66ED-GeneratingFunctionForDirectedAnimalsInAHalfPlane",
+  "reviewer_operation": "site-review-0WmX4H_EoQzF5rJG1WrX5uooVAJCAoQqHe868mMvsHI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Substituting one plus x times A into the quintic factors the difference of the two sides by x times P plus one. The other factor is the quartic difference. The integral formal-series ring has no zero divisors and P plus one has constant coefficient two. The quartic has a unique solution by coefficient recursion and its normalized series has the stated one-position shift.",
+  "source_digest": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2",
+  "target_id": "proposition"
+}
