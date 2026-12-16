@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "a63e94719778a00cddbead0bfd9e13b8f73920f847b6df431c88ed11353cca91",
-      "source": {
-        "revision": "1a38487a34a228626d59fea6fb164c41f8dfdfad",
-        "path": "README.md",
-        "sha256": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2",
-        "authors": [
-          "Jeff Sponaugle"
-        ],
-        "locator": "Generating function conjecture, line 9",
-        "prior_credit": "Jeff Sponaugle stated this conjecture in December 2026 in Alain Denise’s OEIS entry A011791. Paul D. Hanna recorded the comparison series in A259757."
-      },
       "reading": {
         "en": {
           "statement": "Is $a(n)$ the term of index $n+1$ of A259757 for every $n\\ge0$? Equivalently, do the identities $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ and $P^2=1+x+xP^5$ hold?",
@@ -35,7 +23,43 @@
           "title": "半平面有向格点动物的生成函数",
           "value": "这两个恒等式把局部几何限制与涵盖所有大小的代数生成函数联系起来。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The normalized series begins with one. Size one contributes at degree zero of A and degree one of P.",
+        "correspondence": {
+          "conclusion": "Is $a(n)$ the term of index $n+1$ of A259757 for every $n\\ge0$? Equivalently, do the identities $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ and $P^2=1+x+xP^5$ hold?",
+          "correspondence": "Multiplication by x shifts each count to index n plus one. In the quintic, twice each positive degree coefficient of P is determined by earlier coefficients since the constant is one. This singles out the comparison sequence. Substituting P gives the quartic residual multiplied by x times one plus P, a nonzero factor in the power series domain. Thus either identity determines the full comparison and the conjunction asks for the same result.",
+          "definitions": "At positive height each site needs one predecessor inside the set. Height decreases strictly on tracing a path back, so the root is reached. Conversely the last edge gives such a predecessor. A path to height j visits j plus one distinct sites. Thus j is at most n and the horizontal coordinate is between zero and three times n. The finite rectangle loses no sets and each subset occurs once.",
+          "hypotheses": "A directed animal is a finite set containing $(0,0)$. Every site has a path from the origin within the set using steps $(k,1)$ with $k\\in\\{0,1,2,3\\}$. For $n\\ge0$, let $a(n)$ count such sets of size $n+1$ with $2i\\le3j$ at every site $(i,j)$. Work over $\\mathbb{Z}[[x]]$ with $A=\\sum_{n\\ge0}a(n)x^n$ and $P=1+xA$. The series of A259757 has constant term one and satisfies the displayed equation for $P$.",
+          "reviewer": "site-review-0WmX4H_EoQzF5rJG1WrX5uooVAJCAoQqHe868mMvsHI",
+          "scope": "Generating function conjecture, line 9",
+          "source_statement": "Is $a(n)$ the term of index $n+1$ of A259757 for every $n\\ge0$? Equivalently, do the identities $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ and $P^2=1+x+xP^5$ hold?"
+        },
+        "dependencies": "Finite products, powersets, filtering and cardinality. Integer power series, their coefficient constructor and the indeterminate.",
+        "domains": "Finite sets of pairs of natural numbers rooted at the origin. Heights increase by one. The coefficient index is unrestricted. The formal series have integer coefficients.",
+        "evidence": {
+          "audit_sha256": "5c022cb689288e822ca98041cf168ff543e0204508185e9d747de69a4ed3fb8c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d0b311268f0f39a2059ac19a54a6c7ad28378703b3d785aa26b9e0068e8dca2d"
+        },
+        "nonvacuity": "The origin alone qualifies at index zero. At index one the first horizontal displacement can be zero or one on the left.",
+        "preparer": "site-publication-1a38487a34a228626d59fea6fb164c41f8dfdfad",
+        "reviewer": "site-review-0WmX4H_EoQzF5rJG1WrX5uooVAJCAoQqHe868mMvsHI",
+        "source_sha256": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2",
+        "target_digest": "a63e94719778a00cddbead0bfd9e13b8f73920f847b6df431c88ed11353cca91"
+      },
+      "source": {
+        "authors": [
+          "Jeff Sponaugle"
+        ],
+        "locator": "Generating function conjecture, line 9",
+        "path": "README.md",
+        "prior_credit": "Jeff Sponaugle stated this conjecture in December 2026 in Alain Denise’s OEIS entry A011791. Paul D. Hanna recorded the comparison series in A259757.",
+        "revision": "1a38487a34a228626d59fea6fb164c41f8dfdfad",
+        "sha256": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2"
+      },
+      "state": "ready",
+      "target_digest": "a63e94719778a00cddbead0bfd9e13b8f73920f847b6df431c88ed11353cca91"
     }
   }
 }
