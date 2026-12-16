@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-041102-66ED-GeneratingFunctionForDirectedAnimalsInAHalfPlane",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a63e94719778a00cddbead0bfd9e13b8f73920f847b6df431c88ed11353cca91",
+      "source": {
+        "revision": "1a38487a34a228626d59fea6fb164c41f8dfdfad",
+        "path": "README.md",
+        "sha256": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2",
+        "authors": [
+          "Jeff Sponaugle"
+        ],
+        "locator": "Generating function conjecture, line 9",
+        "prior_credit": "Jeff Sponaugle stated this conjecture in December 2026 in Alain Denise’s OEIS entry A011791. Paul D. Hanna recorded the comparison series in A259757."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $a(n)$ the term of index $n+1$ of A259757 for every $n\\ge0$? Equivalently, do the identities $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ and $P^2=1+x+xP^5$ hold?",
+          "title": "Generating function for directed animals in a half plane",
+          "value": "The two identities connect a local geometric constraint to an algebraic series for every size."
+        },
+        "zh": {
+          "statement": "是否对每个 $n\\ge0$，$a(n)$ 都等于 A259757 中下标为 $n+1$ 的项？等价地，是否有 $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ 和 $P^2=1+x+xP^5$？",
+          "title": "半平面有向格点动物的生成函数",
+          "value": "这两个恒等式把局部几何限制与涵盖所有大小的代数生成函数联系起来。"
+        }
+      }
+    }
+  }
 }
