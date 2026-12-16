@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a(n) = A259757(n+1)",
+      "id": "shift",
+      "lean_fragment": "let P := 1 + x * A",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A(x) = 1 + 2*x*A(x) + 4*x^2*A(x)^2 + 3*x^3*A(x)^3 + x^4*A(x)^4",
+      "id": "quartic",
+      "lean_fragment": "A = 1 + 2 * x * A + 4 * x^2 * A^2 + 3 * x^3 * A^3 + x^4 * A^4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "P(x)^2 = 1 + x + x*P(x)^5",
+      "id": "quintic",
+      "lean_fragment": "P^2 = 1 + x + x * P^5",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-1a38487a34a228626d59fea6fb164c41f8dfdfad",
+  "reading": {
+    "en": {
+      "contribution": "The two identities connect a local geometric constraint to an algebraic series for every size.",
+      "credit": "Jeff Sponaugle stated this conjecture in December 2026 in Alain Denise’s OEIS entry A011791. Paul D. Hanna recorded the comparison series in A259757.",
+      "motivation": "Agreement of the published coefficients leaves the behavior at larger sizes open.",
+      "statement": "Is $a(n)$ the term of index $n+1$ of A259757 for every $n\\ge0$? Equivalently, do the identities $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ and $P^2=1+x+xP^5$ hold?",
+      "title": "Generating function for directed animals in a half plane"
+    },
+    "zh": {
+      "contribution": "这两个恒等式把局部几何限制与涵盖所有大小的代数生成函数联系起来。",
+      "credit": "Jeff Sponaugle 于二〇二六年十二月在 Alain Denise 的整数数列在线百科全书条目 A011791 中提出这个猜想。对照数列 A259757 由 Paul D. Hanna 给出。",
+      "motivation": "已公布的系数相符，仍需确定任意大小时的计数。",
+      "statement": "是否对每个 $n\\ge0$，$a(n)$ 都等于 A259757 中下标为 $n+1$ 的项？等价地，是否有 $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ 和 $P^2=1+x+xP^5$？",
+      "title": "半平面有向格点动物的生成函数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-041102-66ED-GeneratingFunctionForDirectedAnimalsInAHalfPlane",
+  "review_scope": {
+    "boundary_cases": "The normalized series begins with one. Size one contributes at degree zero of A and degree one of P.",
+    "correspondence": {
+      "conclusion": "Is $a(n)$ the term of index $n+1$ of A259757 for every $n\\ge0$? Equivalently, do the identities $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ and $P^2=1+x+xP^5$ hold?",
+      "correspondence": "Multiplication by x shifts each count to index n plus one. In the quintic, twice each positive degree coefficient of P is determined by earlier coefficients since the constant is one. This singles out the comparison sequence. Substituting P gives the quartic residual multiplied by x times one plus P, a nonzero factor in the power series domain. Thus either identity determines the full comparison and the conjunction asks for the same result.",
+      "definitions": "At positive height each site needs one predecessor inside the set. Height decreases strictly on tracing a path back, so the root is reached. Conversely the last edge gives such a predecessor. A path to height j visits j plus one distinct sites. Thus j is at most n and the horizontal coordinate is between zero and three times n. The finite rectangle loses no sets and each subset occurs once.",
+      "hypotheses": "A directed animal is a finite set containing $(0,0)$. Every site has a path from the origin within the set using steps $(k,1)$ with $k\\in\\{0,1,2,3\\}$. For $n\\ge0$, let $a(n)$ count such sets of size $n+1$ with $2i\\le3j$ at every site $(i,j)$. Work over $\\mathbb{Z}[[x]]$ with $A=\\sum_{n\\ge0}a(n)x^n$ and $P=1+xA$. The series of A259757 has constant term one and satisfies the displayed equation for $P$.",
+      "reviewer": "site-review-0WmX4H_EoQzF5rJG1WrX5uooVAJCAoQqHe868mMvsHI",
+      "scope": "Generating function conjecture, line 9",
+      "source_statement": "Is $a(n)$ the term of index $n+1$ of A259757 for every $n\\ge0$? Equivalently, do the identities $A=1+2xA+4x^2A^2+3x^3A^3+x^4A^4$ and $P^2=1+x+xP^5$ hold?"
+    },
+    "dependencies": "Finite products, powersets, filtering and cardinality. Integer power series, their coefficient constructor and the indeterminate.",
+    "domains": "Finite sets of pairs of natural numbers rooted at the origin. Heights increase by one. The coefficient index is unrestricted. The formal series have integer coefficients.",
+    "nonvacuity": "The origin alone qualifies at index zero. At index one the first horizontal displacement can be zero or one on the left.",
+    "preparer": "site-publication-1a38487a34a228626d59fea6fb164c41f8dfdfad",
+    "reviewer": "site-review-0WmX4H_EoQzF5rJG1WrX5uooVAJCAoQqHe868mMvsHI",
+    "source_sha256": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2",
+    "target_digest": "a63e94719778a00cddbead0bfd9e13b8f73920f847b6df431c88ed11353cca91"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jeff Sponaugle"
+    ],
+    "locator": "Generating function conjecture, line 9",
+    "path": "README.md",
+    "prior_credit": "Jeff Sponaugle stated this conjecture in December 2026 in Alain Denise’s OEIS entry A011791. Paul D. Hanna recorded the comparison series in A259757.",
+    "revision": "1a38487a34a228626d59fea6fb164c41f8dfdfad",
+    "sha256": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2"
+  },
+  "source_digest": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2",
+  "sources": {
+    "README.md": {
+      "sha256": "ecd1fb0085be302c0a66a9813918802b86bb78d0562aa257988536e4a24774d2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef fourAnimal (S : Finset (ℕ × ℕ)) : Prop :=\n  (0, 0) ∈ S ∧ ∀ p ∈ S, p = (0, 0) ∨\n    ∃ q ∈ S, ∃ k : ℕ, k ≤ 3 ∧ p = (q.1 + k, q.2 + 1)\n\ndef leftHalf (p : ℕ × ℕ) : Prop := 2 * p.1 ≤ 3 * p.2\n\nnoncomputable def fourCount (side : (ℕ × ℕ) → Prop) (n : ℕ) : ℕ := by\n  classical\n  exact (((Finset.range (3 * n + 1) ×ˢ Finset.range (n + 1)).powerset).filter\n    (fun S => S.card = n + 1 ∧ fourAnimal S ∧ ∀ p ∈ S, side p)).card\n\nnoncomputable def fourSeries : PowerSeries ℤ :=\n  PowerSeries.mk (fun n => (fourCount leftHalf n : ℤ))\n\ndef wishpool_target_prop : Prop :=\n  let A := fourSeries\n  let x : PowerSeries ℤ := PowerSeries.X\n  let P := 1 + x * A\n  A = 1 + 2 * x * A + 4 * x^2 * A^2 + 3 * x^3 * A^3 + x^4 * A^4 ∧\n  P^2 = 1 + x + x * P^5\n",
+    "state": "preparing",
+    "target_digest": "a63e94719778a00cddbead0bfd9e13b8f73920f847b6df431c88ed11353cca91"
+  },
+  "target_id": "proposition"
+}
